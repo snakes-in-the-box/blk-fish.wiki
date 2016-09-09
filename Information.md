@@ -15,7 +15,8 @@ numTrees - Number of trees in the random forest.
 
 featureSubsetStrategy - Number of features to consider for splits at each node. Supported: "auto", "all", "sqrt", "log2", "onethird". If "auto" is set, this parameter is set based on numTrees: if numTrees == 1, set to "all"; if numTrees > 1 (forest) set to "sqrt".
 
-impurity - Criterion used for information gain calculation. Supported values: "gini" (recommended) or "entropy".**Used by the CART (classification and regression tree) algorithm, Gini impurity is a measure of how often a randomly chosen element from the set would be incorrectly labeled if it was randomly labeled according to the distribution of labels in the subset.-Wikipedia Decision Tree learning. The entropy measure is taken from information theory. An analogy would be to compare as decision tree to a game of twenty questions, a good question in that game would score highly in information gain.**
+impurity - Criterion used for information gain calculation. Supported values: "gini" (recommended) or "entropy".
+**"Used by the CART (classification and regression tree) algorithm, Gini impurity is a measure of how often a randomly chosen element from the set would be incorrectly labeled if it was randomly labeled according to the distribution of labels in the subset."-Wikipedia Decision Tree learning. The entropy measure is taken from information theory. An analogy would be to compare as decision tree to a game of twenty questions, a good question in that game would score highly in information gain.**
 
 maxDepth - Maximum depth of the tree. E.g., depth 0 means 1 leaf node; depth 1 means 1 internal node + 2 leaf nodes. (suggested value: 4)
 
