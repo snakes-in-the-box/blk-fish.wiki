@@ -28,10 +28,15 @@ seed - Random seed for bootstrapping and choosing feature subsets.
 
 input - Training dataset: RDD of LabeledPoint. Labels should take values {0, 1, ..., numClasses-1}.
 
-boostingStartegy - Structure that governs the operation of the algorithm. Has it's own parameters:
-*treeStartegy - Structure that governs the creation of the decision trees, has most of the same parameters as Random Forest (eg. maxDepth, maxBins, impurity, etc.) Also have parameter we used called minInformationGain which requires a minimum value of info gained for a node split to be valid.
-*loss - The loss function to be minimized during training
-*numIterations - Number of iterations used in the boosting e.g. number of trees used in final model
-*Learning rate - Step size for the weights traversing the gradient
-*validationTotal - Errror Tolerance value that governs the termination condition for iteration termination based on accuracy of the model on the validation set
+boostingStartegy - Structure that governs the operation of the algorithm. Has the following parameters parameters:
+
+treeStartegy - Structure that governs the creation of the decision trees, has most of the same parameters as Random Forest (eg. maxDepth, maxBins, impurity, etc.) Also have parameter we used called minInformationGain which requires a minimum value of info gained for a node split to be valid.
+
+loss - The loss function to be minimized during training
+
+numIterations - Number of iterations used in the boosting e.g. number of trees used in final model
+
+Learning rate - Step size for the weights traversing the gradient
+
+validationTotal - Error Tolerance value that governs the termination condition for iteration termination based on accuracy of the model on the validation set
 
