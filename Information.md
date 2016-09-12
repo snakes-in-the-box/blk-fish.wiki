@@ -24,7 +24,7 @@ maxBins - maximum number of bins used for splitting features (suggested value: 1
 
 seed - Random seed for bootstrapping and choosing feature subsets.
 
-# PARAMETERS FOR GRADIENT DESCENT
+# PARAMETERS FOR GRADIENT BOOSTED TREES
 
 input - Training dataset: RDD of LabeledPoint. Labels should take values {0, 1, ..., numClasses-1}.
 
