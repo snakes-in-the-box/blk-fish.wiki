@@ -1,1 +1,5 @@
 Welcome to the blk-fish wiki!
+
+This project is based on the Microsoft Malware challenge hosted on Kaggle spring of 2015. The competition was essentially to classify 9 kinds of malware. The data available was in two forms, byte code and assembly code. For more specific information on the data and the competition please visit [this site.](https://www.kaggle.com/c/malware-classification/data)
+
+After a summary review of the top 7 finishers in the competition we were surprised to find that uni-gram byte code alone was a highly predictive feature. To elaborate a single word frequency such as: 56,00,ff was enough to achieve 96% accuracy in one entry. The value of this feature was confirmed by performing an Infogain attribute selection search on a small subs-sample during pretesting. All of the top place finishers used this feature as a base and squeezed extra performance out of features such as larger  n-grams of the byte and assembly code or used novel additions. Each top performer invariably used some form of meta tree-based classifier, either Random Forests, traditional Gradient Boosted trees, or XGBoost. 
