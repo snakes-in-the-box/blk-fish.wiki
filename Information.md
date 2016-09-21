@@ -2,9 +2,11 @@ https://databricks.com/blog/2016/01/04/introducing-apache-spark-datasets.html
 
 This is the best explanation of Datasets I have found. In contrast to RDD's, Datasets are strongly-typed collections of objects, meaning you can (and must) define them in the way that you want. There are side by side comparisons of how to code simple things in RDD's and Datasets.
 
+RANDOM FORESTS
+
 ![Random Forests](https://www.researchgate.net/profile/Anwar_Isied/publication/282294180/figure/fig10/AS:283113084211213@1444510827643/Figure-210-Random-Forest.png)
 
-# PARAMETERS FOR RANDOM FOREST
+# PARAMETERS FOR RANDOM FORESTS
 
 Parameters:
 input - Training dataset: RDD of LabeledPoint. Labels should take values {0, 1, ..., numClasses-1}.
